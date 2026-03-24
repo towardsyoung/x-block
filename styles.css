@@ -1,0 +1,32 @@
+/* styles.css */
+.x-block-btn {
+  background-color: transparent;
+  border: 1px solid rgb(83, 100, 113);
+  border-radius: 9999px;
+  color: #f4212e;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  margin-left: 8px;
+  padding: 0 12px;
+  height: 24px;
+  line-height: 24px;
+  transition: background-color 0.2s, border-color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.x-block-btn:hover {
+  background-color: rgba(244, 33, 46, 0.1);
+  border-color: #f4212e;
+}
+
+/* 适配暗色模式和亮色模式 */
+@media (prefers-color-scheme: dark) {
+  .x-block-btn {
+    border-color: rgb(83, 100, 113);
+  }
+}

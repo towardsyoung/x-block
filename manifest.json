@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "X-Blocker (Twitter Feed)",
+  "version": "1.0",
+  "description": "Hide tweets from blocked users on X (formerly Twitter) feed.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://x.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "X-Blocker",
+    "default_popup": "options.html"
+  }
+}
